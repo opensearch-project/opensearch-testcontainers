@@ -46,6 +46,9 @@ repositories {
 
 dependencies {
   implementation("org.testcontainers:testcontainers:2.0.5")
+  constraints {
+    implementation("org.apache.commons:commons-lang3:3.22.0")
+  }
   testImplementation(platform("org.junit:junit-bom:6.1.3"))
   testImplementation("org.junit.jupiter:junit-jupiter")
   testImplementation("org.junit.jupiter:junit-jupiter-params")
